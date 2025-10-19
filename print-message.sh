@@ -1,6 +1,6 @@
 #!/bin/bash
 #Define an array of catchphrases
-PHRASES=("ITS A TRAP" "IM YOUR FATHER" "HEY ITS A TITY")
+PHRASES=("ITS A TRAP" "IM IRON MAN" "HEY ITS BEN 10")
 
 #Randomly select a phrase
 RANDOM_INDEX=$((RANDOM%${#PHRASES[@]}))
